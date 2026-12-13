@@ -7,7 +7,7 @@ fn main() {
     io::stdin().read_line(&mut line).unwrap();
     let name = line.trim_end_matches(|c| c == '\r' || c == '\n');
 
-    // TODO: print the two lines described in the exercise.
-    // Use a {} placeholder for name; do not type any name yourself.
+    println!("Hello, {name}!");
+    println!("Welcome to Rust.");
     let _ = name;
 }
