@@ -5,8 +5,8 @@ fn main() {
     let mut lines = stdin.lock().lines();
     let first = lines.next().unwrap().unwrap();
     let second = lines.next().unwrap().unwrap();
-    let first: i32 = first.parse().unwrap();
-    let second: i32 = second.parse().unwrap();
+    let first: u32 = first.parse().unwrap();
+    let second: u32 = second.parse().unwrap();
 
     println!("{first}");
     println!("{}", first+second);
