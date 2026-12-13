@@ -1,0 +1,9 @@
+.prog
+*.class
+__pycache__/
+node_modules/
+
+.idea/
+.vscode/
+.env
+.env.*
