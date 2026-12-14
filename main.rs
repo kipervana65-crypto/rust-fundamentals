@@ -1,14 +1,13 @@
-use std::io::{self, BufRead};
+use std::io::{self, Read};
 
 fn main() {
-    let stdin = io::stdin();
-    let mut lines = stdin.lock().lines();
-    let first = lines.next().unwrap().unwrap();
-    let second = lines.next().unwrap().unwrap();
-    let first: i64 = first.parse().unwrap();
-    let second: i64 = second.parse().unwrap();
+    let mut input = String::new();
+    io::stdin().read_to_string(&mut input).unwrap();
 
-    println!("{first}");
-    println!("{}", first+second);
-    let _ = (&first, &second);
+    let mut sum: i64 = 0;
+    for token in input.split_whitespace() {
+        let num: i64 = token.parse().unwrap();
+        sum += num;
+        println!("{sum}");
+    }
 }
